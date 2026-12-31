@@ -1,0 +1,12 @@
+# Copy to ~/.config/pihole-mcp/config.toml and run: chmod 600 ~/.config/pihole-mcp/config.toml
+# Values below are examples. Keep the quotes around text values.
+# One block per Pi-hole. The word after "pihole." is the name you'll use in chat.
+[pihole.main]
+url = "https://192.168.1.60"               # https, so the app password isn't sent in plain text
+app_password = "your-app-password"          # Settings > Web interface / API > Expert > Configure app password
+verify_tls = false                          # Pi-hole uses a self-signed certificate by default
+
+# [pihole.iot]
+# url = "https://192.168.50.60"
+# app_password = "the-other-app-password"
+# verify_tls = false
